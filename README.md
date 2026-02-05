@@ -1,4 +1,4 @@
-# cicd-study-ssm-ecr-s3
+# CI/CD Study With SSM, ECR, S3
 
 애플리케이션 소스를 S3에서 내려받아 Docker 이미지를 빌드하고, ECR에 푸시한 뒤 Private EC2에 SSM으로 배포하는 파이프라인 리포지토리입니다.
 
@@ -18,5 +18,6 @@
 ## S3 폴더 구조 예시
 - `s3://<bucket>/fastapi-private/`
 - `s3://<bucket>/nginx-private/`\n
+
 
 
